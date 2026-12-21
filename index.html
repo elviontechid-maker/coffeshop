@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Kala — Artisan Roastery & Coffee Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" aria-label="Kopi Kala Beranda">
+        KOPI<span>KALA</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html" class="active">Beranda</a>
+        <a href="menu.html">Menu</a>
+        <a href="filosofi.html">Filosofi</a>
+        <a href="lokasi.html">Lokasi</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Buka keranjang pesanan" aria-expanded="false" aria-controls="cartDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-label">Pesanan</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Bandung Artisan Roastery • Est. 2022</p>
+          <h1>Seduhan Hangat untuk <em>Jeda</em> di Tengah Hari.</h1>
+          <p class="hero-sub">Biji kopi single-origin dari petani dataran tinggi Jawa Barat, disangrai dalam batch kecil untuk menonjolkan karakter alaminya.</p>
+          <div class="hero-buttons">
+            <a href="menu.html" class="btn btn-primary">Lihat Menu Lengkap</a>
+            <a href="lokasi.html" class="btn btn-outline">Kunjungi Kedai</a>
+          </div>
+        </div>
+        <div class="hero-meta" aria-label="Informasi singkat kedai">
+          <div class="meta-card">
+            <span class="meta-label">Jam Operasional</span>
+            <strong>08.00 – 22.00 WIB</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Alamat</span>
+            <strong>Jl. Cihampelas No. 124</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strip Marquee Keunggulan -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Single Origin Jawa Barat</span><span>•</span>
+        <span>Roast Batch Mingguan</span><span>•</span>
+        <span>Slow Bar & Espresso</span><span>•</span>
+        <span>Wi-Fi Cepat & Stopkontak</span><span>•</span>
+        <span>Area Outdoor Nyaman</span><span>•</span>
+        <span>Single Origin Jawa Barat</span><span>•</span>
+        <span>Roast Batch Mingguan</span><span>•</span>
+        <span>Slow Bar & Espresso</span><span>•</span>
+        <span>Wi-Fi Cepat & Stopkontak</span><span>•</span>
+        <span>Area Outdoor Nyaman</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- Highlight Menu (3 Item Signature) -->
+    <section class="menu-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Kurasi Favorit</p>
+            <h2>Menu Signature Kami</h2>
+          </div>
+          <a href="menu.html" class="text-link">
+            Lihat semua menu
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Menu Favorit 1 -->
+          <article class="menu-card">
+            <div class="menu-card-media">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=80" alt="Kopi Susu Kala" width="700" height="525" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Kopi Susu Kala</h3>
+                <span class="menu-price">Rp 24.000</span>
+              </div>
+              <p>Espresso blend arabika-robusta, susu segar, dan gula aren organik.</p>
+              <button class="add-btn" onclick="addToCart(1)" aria-label="Tambah Kopi Susu Kala ke pesanan">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                Tambah ke Pesanan
+              </button>
+            </div>
+          </article>
+
+          <!-- Menu Favorit 2 -->
+          <article class="menu-card">
+            <div class="menu-card-media">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="V60 Pangalengan" width="700" height="525" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>V60 Pangalengan</h3>
+                <span class="menu-price">Rp 28.000</span>
+              </div>
+              <p>Manual brew dengan notes buah peach, madu, dan aftertaste bersih.</p>
+              <button class="add-btn" onclick="addToCart(2)" aria-label="Tambah V60 Pangalengan ke pesanan">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                Tambah ke Pesanan
+              </button>
+            </div>
+          </article>
+
+          <!-- Menu Favorit 3 -->
+          <article class="menu-card">
+            <div class="menu-card-media">
+              <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=700&q=80" alt="Uji Matcha Latte" width="700" height="525" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Uji Matcha Latte</h3>
+                <span class="menu-price">Rp 29.000</span>
+              </div>
+              <p>Matcha ceremonial grade dari Kyoto berpadu dengan susu creamy.</p>
+              <button class="add-btn" onclick="addToCart(4)" aria-label="Tambah Uji Matcha Latte ke pesanan">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                Tambah ke Pesanan
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filosofi -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Proses penyeduhan kopi manual brew di Kopi Kala" width="900" height="600" loading="lazy">
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Filosofi Kami</p>
+          <h2>Lebih dari Sekadar Cangkir Kopi</h2>
+          <p>Kopi Kala lahir dari keyakinan bahwa jeda singkat dapat mengubah arah hari. Kami bekerja langsung dengan petani di Pangalengan dan Garut untuk menghadirkan profil sangrai yang bersih, manis alami, dan konsisten.</p>
+          <div class="stats">
+            <div class="stat-item">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Arabika Jawa Barat</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">Batch</span>
+              <span class="stat-label">Roasting Mingguan</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Kursi & Stopkontak</span>
+            </div>
+          </div>
+          <div style="margin-top: 28px;">
+            <a href="filosofi.html" class="text-link">
+              Baca cerita lengkap kami
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Suasana -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Atmosfer Kedai</p>
+            <h2>Ruang untuk Bekerja & Berbincang</h2>
+          </div>
+          <a href="lokasi.html" class="text-link">
+            Lihat peta & fasilitas
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Interior meja kopi Kopi Kala" width="800" height="600" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Secangkir kopi di atas meja kayu" width="800" height="600" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Latte art hangat buatan barista" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section class="testimonial-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Kata Mereka</p>
+            <h2>Cerita dari Meja Kopi</h2>
+          </div>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card">
+            <p>"V60 Pangalengannya bersih banget notes buahnya. Tempat favorit buat kerja pagi sebelum ramai."</p>
+            <footer><strong>Raka Pratama</strong> — Desainer Produk</footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"Colokan ada di tiap sudut dan musiknya nggak ganggu buat meeting online. Kopi Susu Kalanya wajib coba."</p>
+            <footer><strong>Nadia Aulia</strong> — Mahasiswa</footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"Butter croissant-nya selalu hangat dan renyah. Suasana sore di area outdoornya bikin betah."</p>
+            <footer><strong>Dimas Wijaya</strong> — Fotografer</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner CTA Reservasi -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <p class="eyebrow" style="color: #e9c7a8;">Reservasi & Gathering</p>
+          <h2>Mau Ngopi Bareng atau Meeting Santai?</h2>
+          <p>Amankan meja indoor atau outdoor kamu lebih awal langsung lewat WhatsApp.</p>
+        </div>
+        <a href="lokasi.html#reserveForm" class="btn btn-primary">Reservasi Meja</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="location">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo">KOPI<span>KALA</span></a>
+        <p class="footer-desc">Jl. Cihampelas No. 124, Bandung<br>Senin – Minggu, 08.00 – 22.00 WIB</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Kontak</h3>
+        <p class="footer-desc">WhatsApp: +62 812-3456-7890<br>Instagram: @kopikala.bdg</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Fasilitas</h3>
+        <p class="footer-desc">Wi-Fi cepat, colokan di setiap meja, musala, dan area outdoor bebas asap.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Kopi Kala. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart-header">
+      <h2 id="cartTitle">Pesanan Kamu</h2>
+      <button class="close-cart" id="closeCartBtn" aria-label="Tutup keranjang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total Estimasi</span>
+        <strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Pesan via WhatsApp</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
